@@ -1,0 +1,22 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search first. If someone has already asked for this, upvote their post instead of starting a new one.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - GeneratePress
+        - GenerateBlocks
+        - Both or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature and what you'd use it for.
+    validations:
+      required: true
